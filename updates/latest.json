@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "0.21.16",
-      "versionCode": 117,
+      "versionName": "1.0.0",
+      "versionCode": 118,
       "packageName": "com.yingjie.android",
-      "tag": "android-v0.21.16",
-      "assetName": "yingjie-android-v0.21.16.apk",
-      "size": 28685889,
-      "sha256": "e79f8b9eb682845cda63569f764a93d74903f97fcc2a22b0ddff23c789fa0e9d",
-      "publishedAt": "2026-12-16T01:51:05Z",
-      "notes": "2026-12-15 — 移动端 0.21.16 + 电视端 0.1.9 + 桌面端 0.3.2：应用内检查更新（国内加速节点下载 + 校验 + 断点续传）\n\n· 新 三端都能在应用内检查更新。之前发版只能靠用户自己去 GitHub 找安装包；现在客户端每次检查先从仓库拉 `updates/latest.json`（按平台记 `versionCode` / `versionName` / `assetName` / `size` / `sha256` / `notes`），再和本机版本比：移动 / 电视以 `versionCode` 为准（`UpdateVersion.isNewer`），桌面按版本名分段比较（避免 `0.3.10 < 0.3.2` 的字符串坑）。入口：手机端 设置「其它」与「关于」页的「检查更新」；电视端 设置 → 关于 → 检查更新（遥控器可操作的自定义弹层）；桌面端 设置 → 关于 → 应用更新 · 新 下载节点不写死在客户端：仓库里的 `updates/mirrors.json` 就是节点清单（`id` / `name` / `prefix` / `enabled`），每次检查更新都重新拉、并缓存到本地，以后换节点只要改这一个文件、不用发新客户端。`prefix` 的规则是「镜像前缀 + 原始 GitHub 地址」，如 `https://gh-proxy.org/https://github.com/…`。清单本身拉取走 raw → jsDelivr → 各节点并发竞速；全部拉不到时退回上次缓存，再退回内置的两个默认节点 · 新 下载链路：多路自动切换 + 断点续传 + SHA-256 校验。按「自动 / GitHub 官方 / 指定节点」排出线路顺序，每一路失败（连接超时、非 200、写盘中断、慢启动 10 秒内不足 64KB）就自动换下一路；已下载的部分保留为 `.part`，下一路带 `Range: bytes=N-` 续传（校验 206 的 `Content-Range` 起点，416 则清空重来）。下载完先比 `size` 再算 `sha256`，不符删掉 `.part` 换下一路；全部线路都失败才报错，并把每路的失败原因一起列出来。下载源可在弹窗里手动选，选择记在 `UpdateStore` 里 · 新 安装：手机 / 电视下载到应用外部目录 `updates/`（经 `FileProvider` 授权给安装器），未授予「安装未知应用」权限时先引导去系统设置开启；Android 8.0+ 正常拉起安装。桌面端 Windows 下载到 `userData/updates/`，校验通过后直接 `shell.openPath` 打开 NSIS 安装包，「打开所在文件夹」可定位文件 · 新 自动检查：启动时静默检查，24 小时内最多一次（`UpdateStore.AUTO_CHECK_INTERVAL_MS`）；发现新版本且超过 24 小时冷却（`PROMPT_COOLDOWN_MS`）才弹窗，同一版本不会每次启动都弹。手机端「关于」页有「自动检查更新」开关，默认开"
+      "tag": "android-v1.0.0",
+      "assetName": "yingjie-android-v1.0.0.apk",
+      "size": 28685896,
+      "sha256": "b95d909b2201ad17737b3f9103829e172538e78f0439b1f82628552fcfe96ab4",
+      "publishedAt": "2026-12-16T02:54:51Z",
+      "notes": "2026-12-16 — 移动端 1.0.0：设置页清理 + 缓存通知只报本次结果\n\n· 调 设置首页不再重复放「检查更新」：上一版在「其它」组和「关于」页各放了一个入口，同一个功能两个入口容易让人以为行为不同；现在只在「设置 → 关于」保留「检查更新」，设置首页只留「清除缓存 / 关于」 · 调 关于页「自动检查更新」的副标题改为「启动时静默检查新版本，不会自动下载」，去掉「（每天最多一次）」这类实现细节 · 调 缓存完成通知不再显示「共缓存 N 集」：只报本次会话的「本次完成 X 集 / 失败 X 集 / X 集已暂停」。旧文案里的累计数跨会话累加，用户每次看到的数字对不上本次操作，反而误导"
     }
   }
 }
