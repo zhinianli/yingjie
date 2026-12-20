@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.0",
-      "versionCode": 123,
+      "versionName": "1.2.1",
+      "versionCode": 124,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.0",
-      "assetName": "yingjie-android-v1.2.0.apk",
-      "size": 28728237,
-      "sha256": "e08a0c5add75377a5b69827121bd0c50d4a3a4326b455c9a7974382df8c5fadf",
-      "publishedAt": "2026-12-20T07:11:38Z",
-      "notes": "1、点播播放器新增弹幕，按剧、集、时间精准对应，没有弹幕会提示\n2、弹幕支持开关，横屏还能设置字号、速度、不透明度和行数\n3、下载剧集时同步缓存弹幕，离线观看也能看；没缓存的离线视频不显示弹幕按钮\n4、弹幕按钮缩小，与其他控制按钮视觉更协调\n5、「设置 → 关于」新增红点，提示三份协议入口\n6、继续观看同名不同年翻拍不再合并"
+      "tag": "android-v1.2.1",
+      "assetName": "yingjie-android-v1.2.1.apk",
+      "size": 28745515,
+      "sha256": "7af17ad1e7c2bdd825fa9bde0cc0a8f108e7c135438fb458cfa6a1307272cfc2",
+      "publishedAt": "2026-12-20T08:43:37Z",
+      "notes": "1、设置页精简说明文案，底部标明内容来自第三方公开源\n2、播放器锁定图标随控制层自动隐藏，点屏可再次唤出\n3、弹幕新增备用源并改进匹配，更多热门剧能刷出弹幕\n4、首页筛选改为「分类 + 年份」，少儿只有年份，分类也能生效\n5、播放源和直播源改为点击弹出操作面板，新增「使用该源」\n6、详情页换源只显示可用源，已失效的源不再出现"
     }
   }
 }
