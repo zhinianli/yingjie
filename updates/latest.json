@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.1",
-      "versionCode": 124,
+      "versionName": "1.2.2",
+      "versionCode": 125,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.1",
-      "assetName": "yingjie-android-v1.2.1.apk",
-      "size": 28745515,
-      "sha256": "7af17ad1e7c2bdd825fa9bde0cc0a8f108e7c135438fb458cfa6a1307272cfc2",
-      "publishedAt": "2026-12-20T08:43:37Z",
-      "notes": "1、设置页精简说明文案，底部标明内容来自第三方公开源\n2、播放器锁定图标随控制层自动隐藏，点屏可再次唤出\n3、弹幕新增备用源并改进匹配，更多热门剧能刷出弹幕\n4、首页筛选改为「分类 + 年份」，少儿只有年份，分类也能生效\n5、播放源和直播源改为点击弹出操作面板，新增「使用该源」\n6、详情页换源只显示可用源，已失效的源不再出现"
+      "tag": "android-v1.2.2",
+      "assetName": "yingjie-android-v1.2.2.apk",
+      "size": 28746351,
+      "sha256": "f003c4710a453788dd088dc434c2f329afaaa13832591245852da10ab584ffdd",
+      "publishedAt": "2026-12-21T13:47:16Z",
+      "notes": "1、弹幕改为多源并行竞速，lotus 主源、dm211 备用，新增动漫源 580899\n2、lotus 并发限流（同时最多 2 个请求）并 404 退避重试，热门剧评论读取超时放宽到 40 秒\n3、修复弹幕默认字号过小、默认不透明度偏低\n4、弹幕设置面板改为横向滑条，字号/速度/不透明度/行数拖动即生效\n5、每集只检测一次弹幕，后台回前台不重复请求；离线已下载集只用本地弹幕、不联网检测\n6、首页更新榜不再显示年份"
     }
   }
 }
