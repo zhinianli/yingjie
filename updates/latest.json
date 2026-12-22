@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.2",
-      "versionCode": 125,
+      "versionName": "1.2.3",
+      "versionCode": 126,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.2",
-      "assetName": "yingjie-android-v1.2.2.apk",
-      "size": 28746351,
-      "sha256": "f003c4710a453788dd088dc434c2f329afaaa13832591245852da10ab584ffdd",
-      "publishedAt": "2026-12-21T13:47:16Z",
-      "notes": "1、弹幕改为多源并行竞速，lotus 主源、dm211 备用，新增动漫源 580899\n2、lotus 并发限流（同时最多 2 个请求）并 404 退避重试，热门剧评论读取超时放宽到 40 秒\n3、修复弹幕默认字号过小、默认不透明度偏低\n4、弹幕设置面板改为横向滑条，字号/速度/不透明度/行数拖动即生效\n5、每集只检测一次弹幕，后台回前台不重复请求；离线已下载集只用本地弹幕、不联网检测\n6、首页更新榜不再显示年份"
+      "tag": "android-v1.2.3",
+      "assetName": "yingjie-android-v1.2.3.apk",
+      "size": 28746365,
+      "sha256": "b2cb2f9c620288bb1789d5687e372441ce95f6893607ab40af66161ce7196fe8",
+      "publishedAt": "2026-12-22T09:26:51Z",
+      "notes": "1、修复修改弹幕样式时，弹幕重新加载的问题，并减小弹幕设置面板宽度；\n2、优化设置页面的UX交互逻辑；\n3、修复从“我的片单-历史”“我的片单-收藏”为入口进行观看时，观看记录未同步到首页的“继续观看”悬浮窗里"
     }
   }
 }
