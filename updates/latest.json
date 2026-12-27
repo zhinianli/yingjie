@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.3",
-      "versionCode": 126,
+      "versionName": "1.2.4",
+      "versionCode": 127,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.3",
-      "assetName": "yingjie-android-v1.2.3.apk",
-      "size": 28746365,
-      "sha256": "b2cb2f9c620288bb1789d5687e372441ce95f6893607ab40af66161ce7196fe8",
-      "publishedAt": "2026-12-22T09:26:51Z",
-      "notes": "1、修复修改弹幕样式时，弹幕重新加载的问题，并减小弹幕设置面板宽度；\n2、优化设置页面的UX交互逻辑；\n3、修复从“我的片单-历史”“我的片单-收藏”为入口进行观看时，观看记录未同步到首页的“继续观看”悬浮窗里"
+      "tag": "android-v1.2.4",
+      "assetName": "yingjie-android-v1.2.4.apk",
+      "size": 28746337,
+      "sha256": "09c220b582e3614efae5039e15e581a2e2fdfa12204e6d591c1bedd3e8253c57",
+      "publishedAt": "2026-12-27T07:21:28Z",
+      "notes": "1、修复关闭「自动续播」后，从首页「继续观看」或「我的片单-历史」进入仍直接跳到播放页的问题，现在会先停留在详情页；\n2、修复离线视频在广告插播处（常见约 6 分钟）画面卡顿、声音正常的问题（更新后需重新下载该集生效）"
     }
   }
 }
