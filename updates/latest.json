@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.4",
-      "versionCode": 127,
+      "versionName": "1.2.5",
+      "versionCode": 128,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.4",
-      "assetName": "yingjie-android-v1.2.4.apk",
-      "size": 28746337,
-      "sha256": "09c220b582e3614efae5039e15e581a2e2fdfa12204e6d591c1bedd3e8253c57",
-      "publishedAt": "2026-12-27T07:21:28Z",
-      "notes": "1、修复关闭「自动续播」后，从首页「继续观看」或「我的片单-历史」进入仍直接跳到播放页的问题，现在会先停留在详情页；\n2、修复离线视频在广告插播处（常见约 6 分钟）画面卡顿、声音正常的问题（更新后需重新下载该集生效）"
+      "tag": "android-v1.2.5",
+      "assetName": "yingjie-android-v1.2.5.apk",
+      "size": 28762737,
+      "sha256": "d2fc5153f424327303c667659887bc2b6ed16fc86dca6dbbfaacfa526f1d13fc",
+      "publishedAt": "2026-12-27T09:06:37Z",
+      "notes": "1、新增离线下载自动剪除视频中插播的广告，下载的文件更短且无广告（已下载的旧文件需删除后重新下载才生效）；\n2、新增在线播放自动跳过视频中插播的广告，进度条与总时长同步变短"
     }
   }
 }
