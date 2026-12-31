@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.5",
-      "versionCode": 128,
+      "versionName": "1.2.6",
+      "versionCode": 129,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.5",
-      "assetName": "yingjie-android-v1.2.5.apk",
-      "size": 28762737,
-      "sha256": "d2fc5153f424327303c667659887bc2b6ed16fc86dca6dbbfaacfa526f1d13fc",
-      "publishedAt": "2026-12-27T09:06:37Z",
-      "notes": "1、新增离线下载自动剪除视频中插播的广告，下载的文件更短且无广告（已下载的旧文件需删除后重新下载才生效）；\n2、新增在线播放自动跳过视频中插播的广告，进度条与总时长同步变短"
+      "tag": "android-v1.2.6",
+      "assetName": "yingjie-android-v1.2.6.apk",
+      "size": 28763131,
+      "sha256": "af2b9714c512e28012bd14e97020821852bca4cd02cf33bbb5573ca24139e317",
+      "publishedAt": "2026-12-31T09:05:09Z",
+      "notes": "1、修复播放卡顿换源失败后弹窗无法单独关闭（「返回」改为「关闭」，收起弹窗继续播放），并修复切换播放源后全局源未同步、源名总显示「自定义源」、历史未记住最新换源的问题；\n2、直播央视/卫视默认源更换为四路主力（best-fan、TVBox_live、mzky、IPv6）并加 7 路镜像与清单内容校验，旧源失效自动迁移；\n3、直播选线改为每台最多 12 条候选、按源轮询 + host 亲和度 + 分批体检提前停，最终保留 3 条互备活线，央视直播连续拉流稳定性明显提升。"
     }
   }
 }
