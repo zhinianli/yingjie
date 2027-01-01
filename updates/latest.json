@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.6",
-      "versionCode": 129,
+      "versionName": "1.2.7",
+      "versionCode": 130,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.6",
-      "assetName": "yingjie-android-v1.2.6.apk",
-      "size": 28763131,
-      "sha256": "af2b9714c512e28012bd14e97020821852bca4cd02cf33bbb5573ca24139e317",
-      "publishedAt": "2026-12-31T09:05:09Z",
-      "notes": "1、修复播放卡顿换源失败后弹窗无法单独关闭（「返回」改为「关闭」，收起弹窗继续播放），并修复切换播放源后全局源未同步、源名总显示「自定义源」、历史未记住最新换源的问题；\n2、直播央视/卫视默认源更换为四路主力（best-fan、TVBox_live、mzky、IPv6）并加 7 路镜像与清单内容校验，旧源失效自动迁移；\n3、直播选线改为每台最多 12 条候选、按源轮询 + host 亲和度 + 分批体检提前停，最终保留 3 条互备活线，央视直播连续拉流稳定性明显提升。"
+      "tag": "android-v1.2.7",
+      "assetName": "yingjie-android-v1.2.7.apk",
+      "size": 28763134,
+      "sha256": "78d585cb73852f1b3d958262e2c738d49dfdb999b1a08edc4f8765e931c26a14",
+      "publishedAt": "2027-01-01T06:06:04Z",
+      "notes": "1、移除上版本直播接入的源，避免导致映界被系统识别为恶意应用。"
     }
   }
 }
