@@ -2,15 +2,15 @@
   "schema": 1,
   "platforms": {
     "android": {
-      "versionName": "1.2.7",
-      "versionCode": 130,
+      "versionName": "1.2.8",
+      "versionCode": 131,
       "packageName": "com.yingjie.android",
-      "tag": "android-v1.2.7",
-      "assetName": "yingjie-android-v1.2.7.apk",
-      "size": 28763134,
-      "sha256": "78d585cb73852f1b3d958262e2c738d49dfdb999b1a08edc4f8765e931c26a14",
-      "publishedAt": "2027-01-01T06:06:04Z",
-      "notes": "1、移除上版本直播接入的源，避免导致映界被系统识别为恶意应用。"
+      "tag": "android-v1.2.8",
+      "assetName": "yingjie-android-v1.2.8.apk",
+      "size": 28763120,
+      "sha256": "8650274f37737cbf90a8f79e4a0bd693ac29107a03caa59d624b57ca523a52cc",
+      "publishedAt": "2027-01-01T06:39:46Z",
+      "notes": "1、修复少量BUG"
     }
   }
 }
